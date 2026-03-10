@@ -1,0 +1,9 @@
+group,variable,n,mean,median,min,max
+All,no2_sentinel5P,251.0,3.360766268260292e-05,2.97e-05,-4.3e-05,0.000134019
+All,no2_ARSO_Titova,366.0,25.024590163934427,23.65,5.9,64.6
+Delovni_dnevi,no2_sentinel5P,106.0,3.788141509433962e-05,3.325e-05,5.06e-06,8.5e-05
+Delovni_dnevi,no2_ARSO_Titova,181.0,29.216574585635357,27.3,12.9,64.6
+Nedelovni_dnevi,no2_sentinel5P,90.0,3.207158148148148e-05,2.9650000000000002e-05,-4.3e-05,0.000134019
+Nedelovni_dnevi,no2_ARSO_Titova,116.0,19.655172413793103,18.35,5.9,48.8
+Delovni_pocitniski_dnevi,no2_sentinel5P,55.0,2.788456363636364e-05,2.31e-05,2.96e-06,0.000112201
+Delovni_pocitniski_dnevi,no2_ARSO_Titova,69.0,23.055072463768116,21.4,11.7,47.8
